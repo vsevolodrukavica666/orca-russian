@@ -1,0 +1,21 @@
+# Extracted app / local junk (not part of the language pack)
+squashfs-root/
+*.AppImage
+*.asar
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Node / build (if added later)
+node_modules/
+dist/
