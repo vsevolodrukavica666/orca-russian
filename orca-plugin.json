@@ -3,7 +3,7 @@
   "id": "orca-russian",
   "publisher": "rukavica",
   "name": "Русский",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Полный русский UI для Orca (community PR #5351 + локальные правки).",
   "engines": {
     "orca": ">=1.4.0"

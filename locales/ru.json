@@ -7928,11 +7928,6 @@
         "GeneralRemoteServerUpdates": {
           "title": "Удалённые серверы Orca"
         },
-        "plugins": {
-          "search": {
-            "title": "Плагины"
-          }
-        },
         "MobileRelayBetaAvailability": {
           "beta": "Бета",
           "about": "О бета-версии Orca Relay",
